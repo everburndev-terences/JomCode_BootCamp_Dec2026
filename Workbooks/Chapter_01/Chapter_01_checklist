@@ -1,0 +1,7 @@
+py --version
+py -m pip --version
+node --version
+npm --version
+git --version
+code --version
+py hello.py
